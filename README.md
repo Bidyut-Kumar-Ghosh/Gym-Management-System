@@ -80,3 +80,7 @@ gym-management-system/
 │
 ├── README.md
 └── package.json
+
+
+
+Developed by BIdyut Kumar Ghosh
